@@ -17,3 +17,9 @@ body {
   width: 155px;
   broder-radius: 55%; /* trik untuk membuat gambar persegi menjadi lingkaran sempurna*/
 }
+
+}
+.kartu-profil img{
+  width: 120px;
+  broder-radius: 50%; /* trik menambahkan bingkai di pinggir profil*/ 
+}
